@@ -28,17 +28,23 @@ agent-skills-poc/
 │   └── references/
 │       ├── VALIDATION_RULES.md  # Detailed validation rules
 │       └── EXAMPLES.md          # Comprehensive examples
+├── get-current-date/
+│   ├── SKILL.md              # Current date retrieval skill
+│   └── scripts/
+│       └── get_date.js       # Node.js script to get current date
 └── README.md
 ```
 
 ## 🚀 Available Skills
 
 ### 1. Calculator
+
 **Name:** `calculator`  
 **Category:** Math  
 **Description:** Performs basic arithmetic operations including addition, subtraction, multiplication, and division.
 
 **Use when:**
+
 - User needs mathematical calculations
 - Arithmetic operations are required
 - Keywords: "calculate", "add", "subtract", "multiply", "divide"
@@ -46,11 +52,13 @@ agent-skills-poc/
 **Location:** [`calculator/SKILL.md`](./calculator/SKILL.md)
 
 ### 2. Text Processor
+
 **Name:** `text-processor`  
 **Category:** Text  
 **Description:** Performs text manipulation operations including case conversion, text reversal, and word counting.
 
 **Use when:**
+
 - Text transformation is needed
 - Case conversion required (uppercase, lowercase, capitalize)
 - Text analysis needed (word count, reverse)
@@ -59,17 +67,33 @@ agent-skills-poc/
 **Location:** [`text-processor/SKILL.md`](./text-processor/SKILL.md)
 
 ### 3. Data Validator
+
 **Name:** `data-validator`  
 **Category:** Validation  
 **Description:** Validates data against specified rules including required fields, email format, and numeric type checks.
 
 **Use when:**
+
 - Form data needs validation
 - Data integrity verification required
 - Email format validation needed
 - Keywords: "validate", "check data", "verify", "required fields"
 
 **Location:** [`data-validator/SKILL.md`](./data-validator/SKILL.md)
+
+### 4. Get Current Date
+
+**Name:** `get-current-date`  
+**Category:** Utility  
+**Description:** Retrieves the current date in YYYY-MM-DD format using a Node.js script.
+
+**Use when:**
+
+- User asks for today's date
+- Current date is needed for logging, timestamps, or records
+- Keywords: "what's today's date", "current date", "today", "what day is it"
+
+**Location:** [`get-current-date/SKILL.md`](./get-current-date/SKILL.md)
 
 ## 📖 How to Use These Skills
 
@@ -117,6 +141,16 @@ chmod +x text-processor/scripts/process_text.sh
 ./text-processor/scripts/process_text.sh reverse "hello"
 ```
 
+### Get Current Date Script
+
+```bash
+# Make script executable (first time only)
+chmod +x get-current-date/scripts/get_date.js
+
+# Usage example
+node get-current-date/scripts/get_date.js    # Output: 2026-01-12
+```
+
 ## 📝 Creating New Skills
 
 To add a new skill following the specification:
@@ -149,6 +183,7 @@ metadata:
 ### 3. Add Instructions
 
 Include:
+
 - **When to Use**: Trigger conditions and keywords
 - **Instructions**: Step-by-step process
 - **Examples**: Input/output examples
